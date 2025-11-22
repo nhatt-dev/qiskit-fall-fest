@@ -1,20 +1,19 @@
 [project]
 name = "qiskit-fall-fest"
-version = "0.1.0"
+version = "1.0.0"
 description = "Qiskit Fall Fest Challenges"
-authors = [
-    {name = "Nhat Tran",email = "nhatt.dev@gmail.com"}
-]
-license = {text = "MIT"}
+authors = [{ name = "Nhat Tran", email = "nhatt.dev@gmail.com" }]
+license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "qiskit[visualization] (>=2.2.3,<3.0.0)",
-    "qiskit-aer (>=0.17.2,<0.18.0)",
-    "qiskit-ibm-runtime (>=0.43.1,<0.44.0)",
-    "numpy (>=2.3.5,<3.0.0)"
+  "qiskit[visualization] (>=2.2.3,<3.0.0)",
+  "qiskit-aer (>=0.17.2,<0.18.0)",
+  "qiskit-ibm-runtime (>=0.43.1,<0.44.0)",
+  "numpy (>=2.3.5,<3.0.0)",
+  "scipy (>=1.16.3,<2.0.0)",
+  "python-dotenv (>=1.2.1,<2.0.0)",
 ]
-
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
